@@ -1,0 +1,8 @@
+[project]
+name = "history-ai-studio-backend"
+version = "0.1.0"
+description = "Backend AI cho AI Historical Video Studio (Phase 1 MVP)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

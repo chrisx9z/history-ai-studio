@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# Tauri / Rust
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# App data
+*.db
+.DS_Store
+
+# Env / secrets
+.env
+.env.local
+Wan2.2-T2V-A14B-MLX-Q4/
+*.safetensors

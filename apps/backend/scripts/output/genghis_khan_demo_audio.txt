@@ -1,0 +1,6 @@
+file '/Users/mndm/Desktop/history-ai-studio/apps/backend/scripts/output/clips/scene_0.mp4'
+file '/Users/mndm/Desktop/history-ai-studio/apps/backend/scripts/output/clips/scene_1.mp4'
+file '/Users/mndm/Desktop/history-ai-studio/apps/backend/scripts/output/clips/scene_2.mp4'
+file '/Users/mndm/Desktop/history-ai-studio/apps/backend/scripts/output/clips/scene_3.mp4'
+file '/Users/mndm/Desktop/history-ai-studio/apps/backend/scripts/output/clips/scene_4.mp4'
+file '/Users/mndm/Desktop/history-ai-studio/apps/backend/scripts/output/clips/scene_5.mp4'

@@ -1,0 +1,8 @@
+{
+  "identifier": "default",
+  "description": "Quyen mac dinh cho main window - Tauri 2 yeu cau khai bao ro rang (khac Tauri 1). Thieu file nay khong chan viec render UI co ban (khong dung invoke() o Phase 1), nhung se chan cac lenh Tauri native (file dialog, notification...) can them o Phase 2+.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}
